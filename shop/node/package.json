@@ -1,0 +1,8 @@
+{
+  "name": "easner-example-shop",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "@easner/node": "^1.0.0" }
+}
